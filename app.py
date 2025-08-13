@@ -17,11 +17,18 @@ def main():
     )
 
     st.title("Financial Video Analysis")
+    
+    # st.write(
+    #     "This app utilizes artificial intelligence to assist financial analysts, investors, and researchers "
+    #     "in analyzing finance-related videos to gain market and economic insights. "
+    #     "With integrated Agentic AI and web search features, it supports informed decision-making "
+    #     "in finance and investment."
+    # )
+
     st.write(
-        "This app utilizes artificial intelligence to assist financial analysts, investors, and researchers "
-        "in analyzing finance-related videos to gain market and economic insights. "
-        "With integrated Agentic AI and web search features, it supports informed decision-making "
-        "in finance and investment."
+        "This app uses artificial intelligence to help financial analysts, investors, and researchers "
+        "analyze finance-related videos, providing clear market, economic, and investment insights to "
+        "support informed decision-making."
     )
 
     # Input API key through Streamlit UI
